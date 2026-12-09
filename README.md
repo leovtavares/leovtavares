@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Leonardo Tavares" width="1024" />
+  <a href="https://www.linkedin.com/in/leovtavares/">
+    <img src="assets/banner.png" alt="Leonardo Tavares" width="1024" />
+  </a>
 </p>
 
 [Português](#português) | [English](#english) | [Español](#español)
